@@ -15,12 +15,13 @@ Start with [CVIP-1](CVIPS/cvip-1.md), which defines the process itself.
 | Number | Title | Type | Status |
 |---|---|---|---|
 | [1](CVIPS/cvip-1.md) | CVIP Purpose and Process | Process | Draft |
-| 2 | Points token standard (non-transferable, single-use, self-describing) | Points | Idea |
+| [2](CVIPS/cvip-2.md) | Points token standard | Points | Draft |
 | 3 | Two-key issuance and claim key | Core | Idea |
 | 4 | Contribution event schema (hook ①) | Interface | Idea |
 | 5 | Identity adapter and masked reference (hook ②) | Interface | Idea |
 | 6 | Offer and slot standard (hook ④) | Interface | Idea |
 | 7 | Act catalogue manifest format | Act | Idea |
+| 8 | Private node with shared control and public proof | Node | Idea |
 
 ## Writing a CVIP
 
