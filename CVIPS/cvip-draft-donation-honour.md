@@ -21,8 +21,8 @@ institutions. The donor then receives a public donor honour.
 A donation never mints Points. The node never holds money. The honour shows no
 amount.
 
-Every record in the dharmic order book is called dharmic data. This CVIP adds a
-third kind of dharmic data beside a care act and a delivered offer.
+Every record in the dharmic order book is called dharmic datta. This CVIP adds a
+third kind of dharmic datta beside a care act and a delivered offer.
 
 ## Motivation
 
@@ -44,7 +44,7 @@ RFC 2119 and RFC 8174.
 
 | Term | Meaning |
 |---|---|
-| Dharmic data | One record in the dharmic order book: a care act, a delivered offer or a donation. |
+| Dharmic datta | One record in the dharmic order book: a care act, a delivered offer or a donation. |
 | Certified receiver | An organisation that the node council has approved to receive donations. |
 | Donation request | A public record in which a certified receiver says what it needs money for. |
 | Pledge | A donor's answer to one donation request. |
@@ -95,7 +95,7 @@ A donation follows the same stages as an offer.
 | 2. Taken | Holder books | Donor pledges |
 | 3. Done | Provider delivers | Donor sends a bank transfer |
 | 4. Confirmed | Holder confirms | Receiver signs "received" |
-| 5. Dharmic data | Record, then the checks | Record, then the checks |
+| 5. Dharmic datta | Record, then the checks | Record, then the checks |
 | 6. Result | Points | Donor honour |
 
 An offer says "I can give this". A donation request says "I need this". They
