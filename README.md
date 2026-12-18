@@ -22,6 +22,8 @@ Start with [CVIP-1](CVIPS/cvip-1.md), which defines the process itself.
 | 6 | Offer and slot standard (hook ④) | Interface | Idea |
 | 7 | Act catalogue manifest format | Act | Idea |
 | 8 | Private node with shared control and public proof | Node | Idea |
+| [draft](CVIPS/cvip-draft-effort-method.md) | Relative effort factor method | Points | Draft, no number yet |
+| [draft](CVIPS/cvip-draft-donation-honour.md) | Donation requests and donor honour | Core | Draft, no number yet |
 
 ## Writing a CVIP
 
