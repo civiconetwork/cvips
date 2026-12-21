@@ -8,13 +8,13 @@ Anyone may write a CVIP. The Federated Council reviews it, publishes it with
 its reasons and adds its tests to the conformance suite. Each node decides
 whether to adopt it. Nobody can force a node to adopt a CVIP.
 
-Start with [CVIP-1](CVIPS/cvip-1.md), which defines the process itself.
+Start with [CVIP-1](CVIPS/cvip-1-purpose-and-process.md), which defines the process itself.
 
 ## Index
 
 | Number | Title | Type | Status |
 |---|---|---|---|
-| [1](CVIPS/cvip-1.md) | CVIP Purpose and Process | Process | Draft |
+| [1](CVIPS/cvip-1-purpose-and-process.md) | CVIP Purpose and Process | Process | Draft |
 | 2 | Points token standard | Points | Idea |
 | 3 | Two-key issuance and claim key | Core | Idea |
 | 4 | Contribution event schema (hook ①) | Interface | Idea |
@@ -29,7 +29,7 @@ Start with [CVIP-1](CVIPS/cvip-1.md), which defines the process itself.
 
 1. Copy [`cvip-template.md`](cvip-template.md) to `CVIPS/cvip-draft-<short-title>.md`.
 2. Fill in every section.
-3. Open a pull request. An editor assigns a number and renames the file.
+3. Open a pull request. An editor assigns a number and renames the file to `CVIPS/cvip-<number>-<short-title>.md`.
 
 ## Folder layout
 
@@ -38,7 +38,7 @@ cvips/
 ├── README.md            this file
 ├── cvip-template.md     template for new proposals
 ├── CVIPS/               one file per proposal
-│   └── cvip-1.md
+│   └── cvip-1-purpose-and-process.md
 └── assets/              diagrams and files, one folder per CVIP
     └── cvip-1/
 ```

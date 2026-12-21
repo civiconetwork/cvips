@@ -140,7 +140,7 @@ Every CVIP MUST include these sections, in this order:
 8. Reference implementation (optional)
 9. Copyright
 
-Files are named `CVIPS/cvip-<number>.md`. Diagrams and other files go in
+Files are named `CVIPS/cvip-<number>-<short-title>.md`. Diagrams and other files go in
 `assets/cvip-<number>/`. The template is in `cvip-template.md`.
 
 ### 7. Rules every CVIP must respect
